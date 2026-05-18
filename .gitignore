@@ -1,0 +1,55 @@
+# 敏感数据文件
+data/
+logs/
+clipboard_data/
+dist/data/
+dist/logs/
+dist/clipboard_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/*.egg-info/
+.eggs/
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+!KeyLoggerPro.spec
+!KeyLogger.spec
+!ClipboardTool.spec
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 日志文件
+*.log
+
+# 数据文件
+*.pkl
+*.json
+*.txt
+!requirements.txt
+!AGENTS.md
+!PRD.md
+!TECH_DESIGN.md

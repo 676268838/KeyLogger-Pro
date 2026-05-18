@@ -1,0 +1,4 @@
+pynput>=1.7.6
+PyQt5>=5.15.0
+pywin32>=227
+psutil>=5.8.0
